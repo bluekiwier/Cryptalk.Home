@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>闲聊APP - 极简、安全的跨平台聊天APP</title>
+    <meta name="description" content="闲聊 是一款基于 Flutter 构建的高级聊天应用，支持 Android, iOS, Web, Windows, macOS, Linux 全平台同步。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <span class="logo-text">闲聊APP</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#features">功能特性</a></li>
+          <li><a href="#platforms">支持平台</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#download" class="btn-primary-sm">立即下载</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="animate-up">随时随地，<br /><span class="text-gradient">沟通无界</span></h1>
+          <p class="description animate-up delay-1">
+            基于 Flutter + .NET CORE 10 的极致流畅体验，支持全平台实时消息同步与安全加密，支持部署到自己的服务器。无论是工作沟通还是日常闲聊，闲聊APP为你提供最纯净的选择。
+          </p>
+          <div class="cta-btns animate-up delay-2">
+            <a href="#download" class="btn-primary">获取应用</a>
+            <a href="#features" class="btn-secondary">了解更多</a>
+          </div>
+        </div>
+        <div class="hero-image animate-fade-in delay-3">
+          <div class="phone-frame">
+            <div class="slider-container">
+              <div class="slider-wrapper">
+                <img src="chat.png" alt="聊天界面" class="slide active" />
+                <img src="contact.png" alt="通讯录界面" class="slide" />
+                <img src="my.png" alt="个人中心" class="slide" />
+              </div>
+            </div>
+            <!-- Phone Decorators -->
+            <div class="phone-notch"></div>
+          </div>
+          <div class="blob"></div>
+          <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">不仅仅是功能，更是艺术</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="icon">🚀</div>
+            <h3>极速同步</h3>
+            <p>基于 WebSocket 的实时消息分发系统，消息秒级送达，全端状态无缝同步。</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">📂</div>
+            <h3>全能文件</h3>
+            <p>支持文档、视频、语音及各类压缩包。内置优秀的预览引擎，工作生活两不误。</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">🎨</div>
+            <h3>绝美设计</h3>
+            <p>优雅的蓝紫渐变色系与 16px 圆角卡片，配合流畅的交互动画，打造视觉盛宴。</p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">🛡️</div>
+            <h3>私密安全</h3>
+            <p>高度关注隐私保护，从本地数据库到传输链路，多层级加密保护你的每一句话。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms" class="platforms">
+      <div class="container">
+        <h2 class="section-title">真正的全平台覆盖</h2>
+        <p class="section-subtitle">一套代码，全端极致体验。你可以自由切换各个设备，且绝不丢失任何数据。</p>
+        <div class="platform-icons">
+          <div class="platform">Android</div>
+          <div class="platform">iOS</div>
+          <div class="platform">Windows</div>
+          <div class="platform">macOS</div>
+          <div class="platform">Linux</div>
+          <div class="platform">Web</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact animate-up">
+      <div class="container">
+        <h2 class="section-title">保持联系</h2>
+        <p class="section-subtitle">有任何建议、反馈或商务合作需求？我们随时恭候。</p>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <div class="contact-info-text">
+              <h4>官方邮箱</h4>
+              <p>support@cryptalk.me</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <div class="contact-info-text">
+              <h4>WeChat / QQ</h4>
+              <p>Chatter_Support</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🌐</div>
+            <div class="contact-info-text">
+              <h4>GitHub</h4>
+              <p>Cryptalk-App / Open-Source</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="download" class="footer">
+      <div class="container">
+        <h3>准备好开始使用了吗？</h3>
+        <p>闲聊APP现已全面开放，选择你的平台，立即加入次世代沟通。</p>
+        <!-- <div class="download-grid">
+          <a href="#" class="download-btn">APK 下载</a>
+          <a href="#" class="download-btn">iOS (TestFlight)</a>
+          <a href="#" class="download-btn">Web 版本</a>
+          <a href="#" class="download-btn">Windows 安装包</a>
+        </div> -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 闲聊.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
